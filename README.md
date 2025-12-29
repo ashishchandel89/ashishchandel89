@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 I am a Computer Science student who likes learning by building real Android apps. I have worked on projects related to calling, mobile security, and staff management. I am interested in improving my development skills and understanding how real-world applications work.
 
 
