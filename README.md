@@ -1,5 +1,8 @@
 # About Me:
-I am a Computer Science student who likes learning by building real Android apps. I have worked on projects related to calling, mobile security, and staff management. I am interested in improving my development skills and understanding how real-world applications work.
+
+I am a Computer Science student and Full Stack Developer passionate about building real-world web applications. I work with the MERN stack (MongoDB, Express.js, React.js, and Node.js) and enjoy creating responsive, scalable, and user-friendly applications.
+
+I also have experience with Java and Android development, and I enjoy learning by building practical projects. I am continuously improving my development skills, exploring modern technologies, and working towards becoming a strong software developer.
 
 
 ## 🌐 Socials:
